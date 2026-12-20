@@ -1,0 +1,8 @@
+{
+  "name": "card-browser-worker",
+  "main": "worker.js",
+  "compatibility_date": "2026-11-01",
+  "kv_namespaces": [
+    { "binding": "CAPTURE_KV","id": "58f4856d102442c58ab39ab8c5e7504d" }
+  ]
+}

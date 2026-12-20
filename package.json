@@ -1,0 +1,14 @@
+{
+  "name": "card-browser-worker",
+  "private": true,
+  "cloudflare": {
+    "bindings": {
+      "CAPTURE_SECRET": {
+        "description": "A password you make up: 30 or more random letters and numbers. **Keep a copy**, then enter it in Card Browser as the Worker secret."
+      },
+      "CAPTURE_KV": {
+        "description": "Storage for captures and your synced JanitorAI session. Created for you."
+      }
+    }
+  }
+}
